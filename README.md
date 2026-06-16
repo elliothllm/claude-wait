@@ -88,6 +88,10 @@ src/bin/notify-done.sh        Stop hook
 macOS only. Uses `osascript` (JXA/AppKit), `perl`, and `launchctl` — all ship
 with macOS.
 
+## License
+
+[MIT](LICENSE) — free for anyone to use, modify, and distribute.
+
 ## Notes / limitations
 
 - Chips render near the cursor *at the moment the event fires*; they don't follow
